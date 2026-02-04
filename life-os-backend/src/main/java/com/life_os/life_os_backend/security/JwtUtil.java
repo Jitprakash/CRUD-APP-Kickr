@@ -10,6 +10,7 @@ public class JwtUtil {
 
     @Value("${jwt.secret}")
     private final String SECRET_KEY ;
+    
     @Value("${jwt.expiration-ms}")
     private final long EXPIRATION ;
 
