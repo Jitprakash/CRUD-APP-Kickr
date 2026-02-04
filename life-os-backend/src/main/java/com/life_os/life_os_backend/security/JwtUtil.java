@@ -9,10 +9,10 @@ import java.util.Date;
 public class JwtUtil {
 
     @Value("${jwt.secret}")
-    private final String SECRET_KEY ;
+    private String SECRET_KEY ;
     
     @Value("${jwt.expiration-ms}")
-    private final long EXPIRATION ;
+    private long EXPIRATION ;
 
     public String generateToken(String userId) {
         return Jwts.builder()
